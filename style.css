@@ -1850,9 +1850,18 @@ body.paged .project-filters {
 
 /* Short laptop screens: trim the home view further */
 @media (min-width: 801px) and (max-height: 760px) {
-  body.paged .eyebrow,
-  body.paged .hero-about p:nth-child(2) {
+  body.paged .eyebrow {
     display: none;
+  }
+
+  /* Paragraf kedua tetap tampil; ruangnya dihemat lewat spasi yang lebih rapat */
+  body.paged .hero-about {
+    margin-top: 10px;
+  }
+
+  body.paged .hero-about p {
+    line-height: 1.55;
+    margin-bottom: 6px;
   }
 
   body.paged .hero {
